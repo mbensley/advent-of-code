@@ -1,8 +1,6 @@
-# Timings: Part A: XX:00 / Part B: XX:00
 import os
 from typing import TextIO
 
-# https://docs.python.org/3/library/
 
 def inputfile():
     return os.path.join(os.path.dirname(__file__), 'input.txt')

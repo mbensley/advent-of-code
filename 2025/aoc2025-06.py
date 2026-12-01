@@ -1,24 +1,7 @@
-# Timings: Part A: XX:00 / Part B: XX:00
 from collections import defaultdict
-from collections import deque
-import ast
-import hashlib
-import heapq
 import math
 import os
-import queue
-import re
-import string
-import sys
-from itertools import product
-from itertools import combinations
-from functools import cache
-from math import floor
-from copy import deepcopy
 from typing import TextIO
-from pprint import pprint
-
-# https://docs.python.org/3/library/
 
 EXAMPLE_INPUT = """
 123 328  51 64 
